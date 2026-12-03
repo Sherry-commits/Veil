@@ -1,0 +1,22 @@
+.report-page {padding-block-end:4rem}
+.report-hero {display:grid;grid-template-columns:1.35fr .65fr;align-items:center;gap:clamp(2rem,6vw,6rem);padding-block:clamp(3rem,7vw,6rem);border-bottom:1px solid var(--line)}
+.report-hero h1 {max-width:13ch}
+.report-hero .report-price {font:1rem/1.5 system-ui;margin:1.6rem 0 1rem}
+.report-link {display:inline-block;border:1px solid var(--gold);background:var(--gl);color:var(--ink);padding:.8rem 1.1rem;text-decoration:none;font:600 .95rem/1.3 system-ui}
+.report-secondary {display:inline-block;margin:1rem;font-size:1.1rem}
+.report-cover {width:min(100%,18rem);justify-self:center;display:flex;flex-direction:column;justify-content:space-between;min-height:22rem;padding:2rem;color:#382e21;background:#eee6d5;border-left:.45rem solid #bda774;outline:1px solid #887759;outline-offset:-1rem;box-shadow:.65rem .65rem 0 #332b20}
+.report-cover span,.report-cover small {font: .8rem/1.55 system-ui}
+.report-cover h2 {font-size:2.8rem;line-height:.95;margin:1.3rem 0 .3rem}
+.report-cover-year {font:3.5rem/1 var(--display);color:#72572c;margin-bottom:2rem}
+.report-intro,.report-section {padding-block:clamp(1.7rem,4vw,3.2rem);border-bottom:1px solid var(--line);scroll-margin-top:5rem}
+.report-intro h2,.report-section h2,.report-checkout h2 {font-size:clamp(2rem,4vw,3rem);margin:.3rem 0 1rem}
+.report-intro p,.report-section p,.report-checkout p {font:1.08rem/1.5 var(--display);color:var(--tl);max-width:76ch}
+.report-toc {columns:2;column-gap:4rem;padding-inline-start:1.9rem;font-size:1.15rem}
+.report-toc li {padding:.3rem 0;break-inside:avoid}
+.report-blocks {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem 2rem}
+.report-blocks h3 {font-size:1.55rem;margin:0;color:var(--gl)}
+.report-blocks p {margin:.45rem 0}
+#order {scroll-margin-top:5rem}
+.report-checkout {margin-block:2rem;padding:clamp(1rem,4vw,2rem)}
+.report-checkout .gold {cursor:pointer}
+@media(max-width:720px){.report-hero{grid-template-columns:1fr}.report-cover{display:none}.report-toc{columns:1}.report-blocks{grid-template-columns:1fr}.report-hero h1{font-size:clamp(3rem,10vw,4rem)}}

@@ -1,0 +1,76 @@
+.location {
+  margin-block: 16px 10px;
+  min-width: 0;
+  font: 14px/1.5 system-ui;
+}
+.search {
+  position: relative;
+  max-width: 34rem;
+}
+.search > label {
+  display: block;
+  margin-bottom: 6px;
+}
+.search > input {
+  width: 100%;
+  min-width: 0;
+  height: 44px;
+  padding: 8px 12px;
+  font: 16px var(--display, Georgia);
+  color: var(--ivory);
+  background: #100e0b;
+  border: 1px solid #65563f;
+  border-radius: 2px;
+}
+.matches {
+  z-index: 10;
+  list-style: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  margin: 0;
+  padding: 0;
+  max-height: 19rem;
+  overflow-y: auto;
+  border: 1px solid var(--line);
+  background: #17130f;
+}
+.matches li {
+  cursor: pointer;
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid var(--line);
+}
+.matches li:hover,
+.matches li[aria-selected='true'] {
+  background: #372d20;
+}
+.matches small,
+.note {
+  display: block;
+  color: var(--muted);
+  font: 13px/1.5 system-ui;
+}
+.switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-block: 0.5rem 0;
+  cursor: pointer;
+}
+.switch input {
+  accent-color: var(--gold);
+  height: 16px;
+  width: 16px;
+  margin: 0;
+}
+.note {
+  margin-top: 4px;
+  overflow-wrap: anywhere;
+}
+.credit {
+  display: inline-block;
+  margin: 0.25rem 0 0 1rem;
+  color: var(--muted);
+  font-size: 12px;
+}

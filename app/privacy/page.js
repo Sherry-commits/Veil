@@ -46,7 +46,7 @@ export default function PrivacyPage() {
 
         <div className="legal-content">
           <h1>Privacy Policy</h1>
-          <p className="last-updated">Last updated: December 2, 2026</p>
+          <p className="last-updated">Last updated: December 3, 2026</p>
 
           <p>
             Veil by Wonlv ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website at veilsame.com (the "Site") and use our calculators and legacy name-reading oracle service (the "Service").
@@ -55,7 +55,7 @@ export default function PrivacyPage() {
           <h2>1. Information We Collect</h2>
 
           <h3>Personal Information You Provide</h3>
-          <p>Free BaZi charts run in your browser. Your birth date, time, city, gender selection and chart stay on your device. Downloaded cards contain only your Day Master archetype and Five Elements balance. We receive your email address if you contact support. The separate legacy name oracle sends submitted reading details to the model provider.</p>
+          <p>Free BaZi charts run in your browser. Your birth date, time, city, gender selection and chart stay on your device. When you choose paid checkout, Veil receives your chart inputs to prepare the PDF. Stripe processes the payment and receives an encrypted chart record and a private return link. Keep that link private. Downloaded cards contain only your Day Master archetype and Five Elements balance. We receive your email address if you contact support. The separate legacy name oracle sends submitted reading details to the model provider.</p>
 
           <h3>Information Collected Automatically</h3>
           <p>When you visit our Site, we may automatically collect:</p>

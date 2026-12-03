@@ -67,8 +67,8 @@ export default function TermsPage() {
             <li>Not use automated tools, bots, or scripts to access the Service</li>
           </ul>
 
-          <h2>4. Free charts and printable preview</h2>
-          <p>Free chart calculations require no payment. The planned $6.99 printable blueprint is a preview. Orders are closed until launch.</p>
+          <h2>4. Free charts and printable reports</h2>
+          <p>Free chart calculations require no payment. The personal 2027 printable PDF costs $9.99 in a single payment. A complete sample is free to download. When checkout is available, Stripe processes payment and the private return link provides access to the personalized PDF.</p>
 
           <h2>5. Intellectual Property</h2>
           <p>All content on the Site, including but not limited to text, graphics, logos, brand design, and the Veil by Wonlv name and branding, is our intellectual property or used with permission. The AI-generated reading content delivered to you is for your personal use only. You may not reproduce, modify, or distribute it commercially without our permission.</p>

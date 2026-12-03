@@ -18,7 +18,7 @@ export default async function sitemap() {
       changeFrequency: 'weekly',
       priority: 0.9,
     },
-    ...['bazi-calculator', 'five-elements-calculator', '2027-bazi-forecast'].map(route => ({
+    ...['bazi-calculator', 'five-elements-calculator', '2027-bazi-forecast', 'bazi-compatibility', '2027-bazi-report'].map(route => ({
       url: `${SITE_URL}/${route}`,
       changeFrequency: 'monthly',
       priority: 0.9,

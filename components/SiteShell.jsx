@@ -6,6 +6,8 @@ const links = [
   ['/bazi-calculator', 'BaZi Calculator'],
   ['/five-elements-calculator', 'Five Elements'],
   ['/2027-bazi-forecast', '2027 Forecast'],
+  ['/bazi-compatibility', 'Compatibility'],
+  ['/2027-bazi-report', 'PDF Report'],
   ['/blog', 'Guides'],
 ]
 export default function SiteShell({ children }) {

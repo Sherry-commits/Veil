@@ -1,0 +1,4 @@
+City names, country codes, coordinates and time-zone identifiers are adapted from GeoNames, https://www.geonames.org/ .
+Source: https://download.geonames.org/export/dump/cities15000.zip (2026-12-03 snapshot).
+License: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/ .
+The directory includes the 10,000 most populous eligible entries plus national capitals from the source. Neighborhoods and historical or abandoned settlements are excluded. Coordinates are rounded to four decimal places. Country codes use ISO 3166-1 alpha-2.

@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import Calculator from './Calculator'
+import WorkedExample from './WorkedExample'
 import { guides, masters, elementDescriptions } from '@/lib/almanac'
 import { stems } from '@/lib/bazi'
 const paths = {
@@ -79,8 +80,8 @@ export default function AlmanacPage({ edition = 'home' }) {
           <div className="hero-text">
             <div className="kicker ruled">
               {edition === 'forecast'
-                ? 'Annual edition · 丁未'
-                : 'Veil almanac · 命理'}
+                ? 'Annual edition · Fire Goat'
+                : 'Veil Almanac'}
             </div>
             <h1>
               {edition === 'home' ? (
@@ -114,6 +115,7 @@ export default function AlmanacPage({ edition = 'home' }) {
             <p>{guide.intro}</p>
             <div className="hero-note">
               <span>✧</span> Free reading <i /> No signup
+              {edition !== 'home' && <a href="#worked-example">Read the worked example</a>}
             </div>
           </div>
           <figure className="dial">
@@ -124,16 +126,12 @@ export default function AlmanacPage({ edition = 'home' }) {
             <figcaption>
               {edition === 'elements' ? (
                 <span className="element-key">
-                  木 Wood · 火 Fire · 土 Earth · 金 Metal · 水 Water
+                  Wood · Fire · Earth · Metal · Water
                 </span>
               ) : edition === 'forecast' ? (
-                <>
-                  Lichun · 4 February 2027 <span>立春</span>
-                </>
+                <>Lichun · 4 February 2027</>
               ) : (
-                <>
-                  The solar term wheel <span>二十四节气</span>
-                </>
+                <>24 Solar Terms</>
               )}
             </figcaption>
           </figure>
@@ -141,6 +139,7 @@ export default function AlmanacPage({ edition = 'home' }) {
       </div>
       <div className="content-width">
         <Calculator />
+        {edition !== 'home' && <WorkedExample edition={edition} />}
         {faq && (
           <section className="reference">
             <span className="kicker">Reading the almanac</span>
