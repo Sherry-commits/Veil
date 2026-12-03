@@ -204,6 +204,7 @@ export default function BlogPost({ params }) {
               {content}
             </ReactMarkdown>
           </div>
+          <aside className="article-cta"><span className="kicker">The Veil chart studio</span><h2>Read your BaZi &amp; Five Elements chart</h2><p>Start with your Day Master and see how the five elements appear across your birth pillars.</p><div><Link href="/bazi-calculator">BaZi Calculator</Link><Link href="/five-elements-calculator">Five Elements Calculator</Link></div></aside>
         </article>
 
         {/* ─── Related Posts ────────────────────────────────────────── */}

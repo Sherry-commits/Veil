@@ -18,12 +18,11 @@ export default async function sitemap() {
       changeFrequency: 'weekly',
       priority: 0.9,
     },
-    {
-      url: `${SITE_URL}/pricing`,
-      lastModified: new Date(),
+    ...['bazi-calculator', 'five-elements-calculator', '2027-bazi-forecast'].map(route => ({
+      url: `${SITE_URL}/${route}`,
       changeFrequency: 'monthly',
-      priority: 0.7,
-    },
+      priority: 0.9,
+    })),
     {
       url: `${SITE_URL}/privacy`,
       lastModified: new Date(),

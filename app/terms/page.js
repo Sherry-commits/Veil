@@ -46,13 +46,13 @@ export default function TermsPage() {
 
         <div className="legal-content">
           <h1>Terms of Service</h1>
-          <p className="last-updated">Last updated: June 1, 2026</p>
+          <p className="last-updated">Last updated: December 2, 2026</p>
 
-          <p>Welcome to Veil by Wonlv. By accessing or using our website at veilsame.com (the "Site") and our name-reading oracle service (the "Service"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree with any part of these Terms, please do not use our Service.</p>
+          <p>Welcome to Veil by Wonlv. By accessing or using our website at veilsame.com (the "Site") and our chart calculators and legacy name-reading oracle service (the "Service"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree with any part of these Terms, please do not use our Service.</p>
 
           <h2>1. Description of Service</h2>
-          <p>Veil by Wonlv provides an AI-powered name-reading oracle that generates personalized interpretations including name origin analysis, elemental personality insights, and destiny guidance. The Service includes a free reading option and a paid "Full Destiny" reading that incorporates birth date information.</p>
-          <p>The readings provided are for entertainment and personal reflection purposes. They are AI-generated interpretations based on name etymology, elemental frameworks, and esoteric symbolism. They do not constitute professional advice of any kind.</p>
+          <p>Veil by Wonlv provides an AI-powered name-reading oracle that generates personalized interpretations including name origin analysis, elemental personality insights, and destiny guidance. The free BaZi and Five Elements calculators generate deterministic birth charts in your browser.</p>
+          <p>The readings provided are for entertainment and personal reflection purposes. Chart interpretations draw on traditional elemental frameworks. They do not constitute professional advice of any kind.</p>
 
           <h2>2. Eligibility</h2>
           <p>You must be at least 13 years of age to use our Service. If you are under the age of majority in your jurisdiction, you represent that you have obtained consent from a parent or legal guardian. The Service is not intended for users under the age of 13.</p>
@@ -67,13 +67,8 @@ export default function TermsPage() {
             <li>Not use automated tools, bots, or scripts to access the Service</li>
           </ul>
 
-          <h2>4. Payments and Refunds</h2>
-
-          <h3>Paid Readings</h3>
-          <p>The Full Destiny reading is priced at $9.90 (USD) as a one-time purchase. Prices are subject to change with notice. Payment is processed securely through our third-party payment processor, Creem.</p>
-
-          <h3>Refund Policy</h3>
-          <p>Due to the digital nature of our Service (AI-generated readings are delivered instantly upon payment), all purchases are final and non-refundable. If you experience a technical issue that prevents you from receiving your reading, please contact our support team at support@veilsame.com, and we will work to resolve the issue.</p>
+          <h2>4. Free charts and printable preview</h2>
+          <p>Free chart calculations require no payment. The planned $6.99 printable blueprint is a preview. Orders are closed until launch.</p>
 
           <h2>5. Intellectual Property</h2>
           <p>All content on the Site, including but not limited to text, graphics, logos, brand design, and the Veil by Wonlv name and branding, is our intellectual property or used with permission. The AI-generated reading content delivered to you is for your personal use only. You may not reproduce, modify, or distribute it commercially without our permission.</p>
@@ -99,7 +94,6 @@ export default function TermsPage() {
           <p>Our Service integrates with third-party services including:</p>
           <ul>
             <li><strong>Anthropic</strong> — AI model for generating readings</li>
-            <li><strong>Creem</strong> — Payment processing</li>
             <li><strong>Vercel</strong> — Website hosting</li>
           </ul>
           <p>We are not responsible for the practices or content of these third-party services. Your interactions with them are governed by their respective terms and policies.</p>
